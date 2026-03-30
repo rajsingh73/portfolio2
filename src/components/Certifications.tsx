@@ -3,10 +3,10 @@ import { Award, ExternalLink } from "lucide-react";
 import SectionWrapper from "./SectionWrapper";
 
 const certs = [
-  { title: "UI/UX Design Thinking & Figma", link: "https://drive.google.com/file/d/1FwlEpG8GRubpruIDpI11rQuIiXG9VGD8/view" },
-  { title: "Cloud Computing – NPTEL", link: "https://drive.google.com/file/d/1j-cxTxJgf3wywwU0AnRctvcgQzgclpBG/view" },
-  { title: "ChatGPT Prompt Engineering – Infosys", link: "https://drive.google.com/file/d/1FxlS78RKUllM_iThgyy-0hrKGFH_nCXg/view" },
-  { title: "Oracle Generative AI Certification", link: "https://drive.google.com/file/d/1KwjjscOI6CQUeg8ZrvG4XLQAZtt3xxOE/view" },
+  { title: "GFG 160", link: "https://www.geeksforgeeks.org/certificate/389f76ea5724e5f9cab2d188d1e0478f" },
+  { title: "Cloud Computing – NPTEL", link: "https://archive.nptel.ac.in/noc/Ecertificate/?q=NPTEL25CS11S153730230504247203" },
+  { title: "Java Programming", link: "https://lpucolab438.examly.io/certificate/U2FsdGVkX1%2B8bxsmcC0%2F5H2O%2F4pqh73g3da2DfNGPcQ%3D" },
+  { title: "Soft Skills", link: "https://www.geeksforgeeks.org/certificate/9039180fe7a94dce9f809cefc47e305f" },
 ];
 
 const Certifications = () => (

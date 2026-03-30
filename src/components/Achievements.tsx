@@ -5,21 +5,21 @@ import SectionWrapper from "./SectionWrapper";
 const achievements = [
   {
     icon: Trophy,
-    title: "300+ Coding Problems Solved",
+    title: "1400+ Coding Problems Solved",
     description: "Consistently solving problems across platforms to strengthen DSA fundamentals.",
-    link: "https://codolio.com/profile/ayushh002",
+    link: "https://codolio.com/profile/Raj__73",
   },
   {
     icon: Star,
     title: "5-Star Rating on HackerRank",
     description: "Achieved top rating in problem solving on HackerRank.",
-    link: "https://www.hackerrank.com/profile/ayushraj569935",
+    link: "https://www.hackerrank.com/profile/raj85singh95",
   },
   {
     icon: Medal,
-    title: "Gold Medalist – International Math Olympiad",
+    title: "LeetCode Rating: 1838, with a best rank of 733 in a contest",
     description: "Recognized for excellence in mathematical reasoning and problem solving.",
-    link: "https://drive.google.com/file/d/1kaMCy5_3-U_su_uuoUYrbSmiZxepuP5Z/view",
+    link: "https://leetcode.com/u/raj_73singh_55/",
   },
 ];
 

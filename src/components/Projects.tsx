@@ -1,25 +1,25 @@
 import { motion } from "framer-motion";
 import { ExternalLink, Github } from "lucide-react";
 import SectionWrapper from "./SectionWrapper";
-import BeatCode from "../assets/beatCode.png";
-import Swiggy from "../assets/swiggy.png";
+import Sonicstream from "../assets/sonicstream.png";
+import Homeservice from "../assets/homeservice.png";
 
 const projects = [
   {
-    title: "Beatcode – Online Coding Platform",
-    thumbnail: BeatCode,
+    title: "HomeEase – Home Service Booking Website",
+    thumbnail: Homeservice,
     description:
-      "A full-stack coding platform where users can write, run, and submit code in multiple languages. Features JWT authentication, Redis-based token invalidation, and Judge0 API integration for real-time code execution.",
-    tech: ["MongoDB", "Express.js", "React.js", "Node.js", "Redis", "Judge0 API", "JWT", "Tailwind CSS", "DaisyUI"],
-    github: "https://github.com/ayushh002/BeatCode",
+      "A full-stack coding platform where users can book various home services.",
+    tech: ["MongoDB", "Express.js", "React.js", "Node.js", "JWT", "Tailwind CSS", "React Router"],
+    github: "https://github.com/rajsingh73/Home-service-Booking",
   },
   {
-    title: "Swiggy – Food Delivery App",
-    thumbnail: Swiggy,
+    title: "SonicStream – Music App",
+    thumbnail: Sonicstream,
     description:
-      "A React-based food delivery application that fetches restaurant and menu data from Swiggy's live API, processes deeply nested JSON structures, and manages cart state using Redux for a seamless user experience.",
-    tech: ["React.js", "Redux", "JavaScript", "REST APIs", "Tailwind CSS", "Axios", "React Router"],
-    github: "https://github.com/ayushh002/swiggy",
+      "A React-based music application, use jamendo API for fetch songs",
+    tech: ["React.js", "Redux", "JavaScript", "REST APIs", "Tailwind CSS", "Axios", "React Router", "Jemendo API"],
+    github: "https://github.com/rajsingh73/Music-system",
   },
 ];
 
@@ -75,7 +75,7 @@ const Projects = () => (
 
     <div className="text-center mt-10">
       <a
-        href="https://github.com/ayushh002"
+        href="https://github.com/rajsingh73"
         target="_blank"
         rel="noopener noreferrer"
         className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-border hover:bg-secondary transition-colors text-foreground font-medium"

@@ -21,7 +21,7 @@ const categories = [
   {
     title: "Soft Skills",
     icon: Users,
-    skills: ["Problem Solving", "Teamwork", "Time Management", "Adaptability"],
+    skills: ["Problem Solving", "Teamwork"],
   },
 ];
 
