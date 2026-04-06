@@ -8,7 +8,7 @@ const Footer = () => (
         <a href="https://github.com/rajsingh73" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
           <Github size={18} />
         </a>
-        <a href="https://www.linkedin.com/in/rajsingh73/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
+        <a href="https1`://www.linkedin.com/in/rajsingh73/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-foreground transition-colors">
           <Linkedin size={18} />
         </a>
         <a href="mailto:raj85singh95@gmail.com" className="text-muted-foreground hover:text-foreground transition-colors">

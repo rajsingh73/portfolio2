@@ -11,8 +11,8 @@ const achievements = [
   },
   {
     icon: Star,
-    title: "5-Star Rating on HackerRank",
-    description: "Achieved top rating in problem solving on HackerRank.",
+    title: "Selected in VISA INC as Summer Intern",
+    description: "Where I will learn, grow, and gain practical industry experience",
     link: "https://www.hackerrank.com/profile/raj85singh95",
   },
   {
